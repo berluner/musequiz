@@ -782,3 +782,4 @@ function restart() {
   allMuses = [...baseMuses];
   nextQuestion();
 }
+showQuestion();
