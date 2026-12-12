@@ -1,4 +1,4 @@
-  showQuestion();  
+ 
 let questionWrapper = document.getElementById("question");
 let answerWrapper = document.getElementById("answers");
 const baseMuses = ['marty', 'atlas', 'corian', 'tianying', 'zkina', 'ascension', 'worldeater', 'hana', 'pea', 'roshan', 'jeff', 'joni', 'lazuli', 'emily', 'kailey', 'killian', 'elisabeth', 'siegfried', 
